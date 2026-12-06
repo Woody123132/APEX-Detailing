@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111214">
+  <meta name="description" content="APEX Detailing — портфолио-концепт автомобильной студии. Полировка, керамика и защитная плёнка для спортивных автомобилей.">
+  <title>APEX Detailing — студия автомобильного детейлинга</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/Oswald.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/hero.jpg" as="image">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="compare.css">
+  <script defer src="compare.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="mast" id="top">
+    <div class="wrap mast-inner">
+      <a class="brand" href="#top" aria-label="APEX Detailing, к началу страницы">
+        <span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="wordmark">APEX</span><span class="descriptor">DETAILING</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false">Меню <span aria-hidden="true">☰</span></button>
+      <nav class="navigation" id="navigation" aria-label="Главное меню">
+        <a href="#services">Услуги</a><a href="#garage">Гараж</a><a href="#studio">Студия</a>
+      </nav>
+      <button class="header-action" type="button" data-plan>Подобрать уход</button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-media" aria-hidden="true">
+        <img class="shot current" src="assets/hero.jpg" alt="" width="1930" height="815" fetchpriority="high">
+        <img class="shot" data-src="assets/gallery-one.jpg" alt="">
+        <img class="shot" data-src="assets/gallery-two.jpg" alt="">
+      </div>
+      <div class="hero-shade"></div>
+      <div class="wrap hero-wrapper">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="rule"></span> Студия автомобильного детейлинга</p>
+          <h1 id="headline">Точность<br>в деталях<span class="accent">.</span></h1>
+          <p class="intro">Восстанавливаем глубину цвета и защищаем кузов. От первого прохода полировальной машинки до последнего блика.</p>
+          <div class="hero-actions"><a class="button primary" href="#services">Выбрать услугу</a><a class="secondary-link" href="#garage">Смотреть работы</a></div>
+        </div>
+        <div class="hero-bottom">
+          <div class="reel-controls" role="group" aria-label="Кадры автомобилей">
+            <span class="reel-count" aria-hidden="true"><strong id="reel-number">01</strong> / 03</span>
+            <div class="reel-bars">
+              <button type="button" data-slide="0" aria-label="Показать Porsche 911 GT3" aria-pressed="true"><i></i></button>
+              <button type="button" data-slide="1" aria-label="Показать BMW M4" aria-pressed="false"><i></i></button>
+              <button type="button" data-slide="2" aria-label="Показать Mercedes-AMG GT S" aria-pressed="false"><i></i></button>
+            </div>
+          </div>
+          <div class="plate" aria-live="polite"><span class="target-icon" aria-hidden="true"></span><span><small>В кадре</small><b id="reel-name">Porsche 911 GT3</b></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section wrap" id="services" aria-labelledby="services-title">
+      <div class="section-head"><div><p class="eyebrow"><span class="rule"></span> Услуги студии</p><h2 id="services-title">Программы ухода<span class="accent">.</span></h2></div>
+        <p class="aside-copy">Три подхода к кузову. Выберите задачу, чтобы посмотреть этапы работы.</p></div>
+      <div class="service-grid">
+        <button class="service" type="button" data-service="polish"><img src="assets/service-polish.jpg" alt="" width="650" height="420" loading="lazy"><span class="service-info"><small>Коррекция лака</small><strong>Полировка</strong><span class="plus" aria-hidden="true">+</span></span></button>
+        <button class="service" type="button" data-service="ceramic"><img src="assets/service-ceramic.jpg" alt="" width="650" height="420" loading="lazy"><span class="service-info"><small>Гидрофобное покрытие</small><strong>Керамика</strong><span class="plus" aria-hidden="true">+</span></span></button>
+        <button class="service" type="button" data-service="film"><img src="assets/service-film.jpg" alt="" width="650" height="420" loading="lazy"><span class="service-info"><small>Защита от сколов</small><strong>Бронеплёнка</strong><span class="plus" aria-hidden="true">+</span></span></button>
+      </div>
+    </section>
+
+    <section class="garage section" id="garage" aria-labelledby="garage-title">
+      <div class="wrap"><div class="section-head"><div><p class="eyebrow"><span class="rule"></span> Гараж APEX</p><h2 id="garage-title">В фокусе<span class="accent">.</span></h2></div><p class="aside-copy">Два спортивных купе. Разберите детали ухода за каждым финишем.</p></div>
+        <div class="garage-grid">
+          <button type="button" class="car-card" data-car="bmw"><img src="assets/gallery-one.jpg" loading="lazy" alt="Чёрный BMW M4 с красными задними фонарями" width="1000" height="670"><span class="car-caption"><span><small>Уход за матовым кузовом</small><strong>BMW M4</strong></span><i class="plus" aria-hidden="true">+</i></span></button>
+          <button type="button" class="car-card" data-car="amg"><img src="assets/gallery-two.jpg" loading="lazy" alt="Графитовый Mercedes-AMG GT S в рабочем боксе" width="1000" height="670"><span class="car-caption"><span><small>Защита передней части</small><strong>Mercedes-AMG GT S</strong></span><i class="plus" aria-hidden="true">+</i></span></button>
+        </div>
+      </div>
+    </section>
+    <section class="studio section wrap" id="studio" aria-labelledby="studio-title">
+      <div class="section-head"><div><p class="eyebrow"><span class="rule"></span> Под светом студии</p><h2 id="studio-title">Поверхность вблизи<span class="accent">.</span></h2></div><p class="aside-copy">Направленный свет проявляет мелкие риски. Сдвиньте границу и проследите, как меняется отражение.</p></div>
+      <apex-comparison></apex-comparison>
+    </section>
+    <section class="finish"><div class="wrap finish-inner"><div><p class="eyebrow"><span class="rule"></span> Для вашего автомобиля</p><h2>С чего начать<span class="accent">?</span></h2></div><button class="button primary" type="button" data-plan>Подобрать уход</button></div></section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="#top" aria-label="APEX Detailing, наверх"><span class="stripes" aria-hidden="true"><i></i><i></i><i></i></span><span class="wordmark">APEX</span><span class="descriptor">DETAILING</span></a><span>Портфолио-концепт HALO Studio</span><a href="#top">Наверх</a></footer>
+  <dialog id="panel" aria-labelledby="dialog-title">
+    <div class="panel-top"><span class="mini-brand">APEX <em>/</em> DETAILING</span><button class="close" type="button" aria-label="Закрыть окно">×</button></div>
+    <div id="panel-body"></div>
+  </dialog>
+</body>
+</html>
